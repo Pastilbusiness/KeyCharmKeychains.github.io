@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KeyCharm - Unique Keychains</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>KeyCharm</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#why-choose-us">Why Choose Us?</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h2>Welcome to KeyCharm</h2>
+        <p>Discover fun and functional keychains that add personality to your keys.</p>
+        <img src="f58716aa-be15-40f7-b61e-d98f295d5321.jpg" alt="KeyCharm Banner" class="hero-img">
+        <a href="#products" class="cta-button">Shop Now</a>
+    </section>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>At KeyCharm, we specialize in crafting high-quality keychains that are both stylish and durable. Our mission is to make everyday accessories extraordinary.</p>
+        <h3>Our Craft</h3>
+        <p>Using premium materials and creative designs, we ensure every keychain is a unique piece of art.</p>
+    </section>
+
+    <section id="products">
+        <h2>Our Keychains</h2>
+        <p>Browse our collection of 6 exclusive keychain designs.</p>
+        <div class="product-menu">
+            <div class="product-item">
+                <img src="0f2eb3f7-2068-4e41-b679-dbdbda153d8d.jpg" alt="Product 1 - Leather Classic">
+                <h3>Leather Classic</h3>
+                <p>Timeless leather keychain with a sleek metal ring.</p>
+                <p class="price">Price: 30 pesos</p>
+            </div>
+            <div class="product-item">
+                <img src="2e4f54e7-5830-4666-be06-09c8ed674ff4.jpg" alt="Product 2 - Animal Charm">
+                <h3>Animal Charm</h3>
+                <p>Adorable animal-shaped keychain made from resin.</p>
+                <p class="price">Price: 30 pesos</p>
+            </div>
+            <div class="product-item">
+                <img src="42aad3e9-8547-4a59-b20e-d7476ab1f626.jpg" alt="Product 3 - Glow-in-the-Dark">
+                <h3>Glow-in-the-Dark</h3>
+                <p>Fun keychain that lights up in the dark for safety.</p>
+                <p class="price">Price: 30 pesos</p>
+            </div>
+            <div class="product-item">
+                <img src="616c3d79-67b7-4a0c-9872-f6dff5142b3b.jpg" alt="Product 4 - Custom Engraved">
+                <h3>Custom Engraved</h3>
+                <p>Personalize with your name or message on metal.</p>
+                <p class="price">Price: 30 pesos</p>
+            </div>
+            <div class="product-item">
+                <img src="098663d1-3945-493f-9599-202e4b88ffe4.jpg" alt="Product 5 - Bottle Opener">
+                <h3>Bottle Opener</h3>
+                <p>Multi-functional keychain with a built-in opener.</p>
+                <p class="price">Price: 30 pesos</p>
+            </div>
+            <div class="product-item">
+                <img src="339850e2-0691-4c76-a285-a2f998c7f27d.jpg" alt="Product 6 - Keychain Set">
+                <h3>Keychain Set</h3>
+                <p>A set of 3 assorted designs for variety.</p>
+                <p class="price">Price: 199 pesos</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="why-choose-us">
+        <h2>Why Choose Us?</h2>
+        <ul>
+            <li>High-quality materials and craftsmanship.</li>
+            <li>Wide variety of designs and customization options.</li>
+            <li>Fast shipping and excellent customer service.</li>
+            <li>Eco-friendly packaging and sustainable practices.</li>
+        </ul>
+    </section>
+
+    <section id="reviews">
+        <h2>Customer Reviews</h2>
+        <div class="review">
+            <p>"Love my Leather Classic keychain! So stylish." - Jamie K.</p>
+        </div>
+        <div class="review">
+            <p>"The Glow-in-the-Dark one is perfect for night walks!" - Taylor M.</p>
+        </div>
+        <div class="review">
+            <p>"Custom engraving made it special. Highly recommend!" - Casey R.</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Get in touch for orders or custom designs.</p>
+        <form id="contact-form">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+        <p>Email: info@keycharm.com | Phone: (123) 456-7890</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 KeyCharm. All rights reserved.</p>
+        <div class="social-links">
+            <a href="#">Facebook</a> | <a href="#">Instagram</a> | <a href="#">Twitter</a>
+        </div>
+    </footer>
+
+    <script>
+        // Basic form submission handler (client-side only - shows alert)
+        document.getElementById('contact-form').addEventListener('submit', function(event) {
+            event.preventDefault(); // Prevent default form submission
+            alert('Thank you for your message! We will get back to you soon. (Note: This is a demo - no email was sent.)');
+            // Reset the form
+            this.reset();
+        });
+    </script>
+</body>
+</html>
